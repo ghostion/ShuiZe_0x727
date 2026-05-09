@@ -40,7 +40,7 @@ maxminddb==2.0.2
 multidict==4.7.6
 netaddr==0.7.19
 openpyxl==2.6.4
-paramiko==2.7.1
+paramiko==4.0.0
 plotly==4.7.1
 pyasn1==0.4.8
 pycares==3.1.1
